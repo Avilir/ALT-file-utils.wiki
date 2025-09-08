@@ -3,6 +3,7 @@
 ## Navigation
 
 * [Home](Home)
+* [Project README](Project-README)
 * [API Reference](API-Reference)
 * [Usage Guide](Usage-Guide)
 * [Use Cases](Use-Cases)
